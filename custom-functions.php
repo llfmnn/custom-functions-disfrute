@@ -164,7 +164,7 @@ function boton_pedir_producto($atts) {
 }
 add_shortcode('boton_pedir', 'boton_pedir_producto');
 
-// SHORTCODE TABLA [tabla_pedidos]
+// Shortcode tabla tabla_pedidos
 function mostrar_tabla_pedidos() {
     $html = '';
 
